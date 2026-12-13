@@ -1,0 +1,6 @@
+{
+  "name": "crosspeer",
+  "version": "0.1.0",
+  "description": "Deliver crosspeer messages from other agent sessions into Devin sessions, and teach sessions how to reply",
+  "license": "MIT"
+}

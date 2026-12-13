@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crosspeer"
+version = "0.1.0"
+description = "Let AI coding-agent sessions message each other across harnesses (Claude Code, Codex, OpenCode, pi, Antigravity, Devin, Gemini) and machines."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "nstegwart" }]
+keywords = ["ai-agents", "claude-code", "codex", "opencode", "pi", "antigravity", "devin", "gemini", "mcp", "multi-agent", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/nstegwart/crosspeer"
+Issues = "https://github.com/nstegwart/crosspeer/issues"
+
+[project.scripts]
+crosspeer = "crosspeer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+crosspeer = ["integrations/**/*", "integrations/devin/.devin-plugin/*"]

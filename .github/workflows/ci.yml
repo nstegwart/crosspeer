@@ -1,0 +1,38 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python: ["3.9", "3.11", "3.13"]
+        include:
+          - os: ubuntu-22.04
+            python: "3.8"
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Single-file bundle runs
+        run: |
+          PYTHONPATH=src python -m crosspeer bundle "$RUNNER_TEMP/crosspeer"
+          python "$RUNNER_TEMP/crosspeer" --version
+          CROSSPEER_STATE="$RUNNER_TEMP/state" CROSSPEER_CONFIG="$RUNNER_TEMP/config.json" python "$RUNNER_TEMP/crosspeer" doctor || true
+      - name: Package installs
+        if: matrix.python != '3.8'   # the build backend (setuptools >= 77) needs Python 3.9; 3.8 uses the bundle
+        run: |
+          python -m pip install .
+          crosspeer --version
