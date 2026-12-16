@@ -1,4 +1,9 @@
-# crosspeer
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/crosspeer-logo-dark.svg">
+    <img src="docs/brand/crosspeer-logo.svg" alt="crosspeer" height="56">
+  </picture>
+</h1>
 
 Let your AI coding agents message each other, across tools and across machines.
 
@@ -7,9 +12,9 @@ OpenCode session on your GPU box to run the slow benchmark. A pi session on a se
 session on your laptop. Each message lands in the receiving agent's own conversation, with the sender's address and
 the exact command to reply.
 
-![crosspeer demo: a Claude Code session on a laptop messages a Codex session on another machine and gets an answer back](docs/media/crosspeer-demo.gif)
+![crosspeer demo: Claude Code, Codex, OpenCode, pi, Antigravity, Devin and Gemini sessions on three machines find and message each other](docs/media/crosspeer-demo.gif)
 
-[Full video, 36 s](docs/media/crosspeer-demo.mp4)
+[Full video with voice-over, 67 s](docs/media/crosspeer-demo.mp4) · [English subtitles](docs/media/captions/crosspeer-demo.en.vtt) · [Credits](docs/media/CREDITS.md)
 
 ```sh
 crosspeer send gpu-box:codex:frontend "users.tenant_id is now required. Update the client types."

@@ -1,0 +1,214 @@
+WEBVTT
+
+1
+00:00:00.200 --> 00:00:00.940
+Claude Code.
+
+2
+00:00:00.960 --> 00:00:02.640
+Codex. OpenCode.
+
+3
+00:00:02.660 --> 00:00:04.420
+pi. Devin. Gemini.
+
+4
+00:00:04.440 --> 00:00:05.180
+Your agents
+
+5
+00:00:05.200 --> 00:00:06.200
+live in different tools,
+
+6
+00:00:06.220 --> 00:00:07.240
+on different machines,
+
+7
+00:00:07.260 --> 00:00:08.220
+and they can't
+
+8
+00:00:08.240 --> 00:00:09.380
+reach each other.
+
+9
+00:00:09.400 --> 00:00:10.900
+crosspeer lets them find
+
+10
+00:00:10.920 --> 00:00:12.260
+and message each other.
+
+11
+00:00:12.280 --> 00:00:12.940
+crosspeer list
+
+12
+00:00:12.960 --> 00:00:14.060
+shows every session
+
+13
+00:00:14.080 --> 00:00:14.980
+with its address:
+
+14
+00:00:15.000 --> 00:00:17.140
+machine, harness, session.
+
+15
+00:00:17.160 --> 00:00:18.760
+crosspeer send delivers.
+
+16
+00:00:18.780 --> 00:00:20.460
+No server, no daemon.
+
+17
+00:00:20.480 --> 00:00:21.600
+Each tool gets the
+
+18
+00:00:21.620 --> 00:00:23.060
+message its own way.
+
+19
+00:00:23.080 --> 00:00:23.800
+Claude Code:
+
+20
+00:00:23.820 --> 00:00:25.180
+its session socket.
+
+21
+00:00:25.200 --> 00:00:26.500
+Codex: the app-server,
+
+22
+00:00:26.520 --> 00:00:28.220
+into the running turn.
+
+23
+00:00:28.380 --> 00:00:30.460
+OpenCode: its HTTP API.
+
+24
+00:00:30.560 --> 00:00:32.040
+pi: an extension.
+
+25
+00:00:32.140 --> 00:00:34.080
+Antigravity and Devin: hooks.
+
+26
+00:00:34.100 --> 00:00:35.860
+Gemini: MCP.
+
+27
+00:00:35.880 --> 00:00:36.840
+Any new harness
+
+28
+00:00:36.860 --> 00:00:37.980
+joins with one command,
+
+29
+00:00:38.000 --> 00:00:39.780
+a hook, or MCP.
+
+30
+00:00:39.800 --> 00:00:40.920
+Every message carries
+
+31
+00:00:40.940 --> 00:00:42.020
+the sender's address,
+
+32
+00:00:42.040 --> 00:00:42.880
+the reply command,
+
+33
+00:00:42.900 --> 00:00:43.660
+and a note:
+
+34
+00:00:43.680 --> 00:00:44.720
+a request,
+
+35
+00:00:44.740 --> 00:00:46.320
+not the user's approval.
+
+36
+00:00:46.360 --> 00:00:47.320
+Another computer?
+
+37
+00:00:47.340 --> 00:00:48.280
+Same command,
+
+38
+00:00:48.300 --> 00:00:49.640
+over plain SSH.
+
+39
+00:00:49.660 --> 00:00:50.460
+The other machine
+
+40
+00:00:50.480 --> 00:00:51.940
+delivers it locally.
+
+41
+00:00:52.040 --> 00:00:53.060
+Codex on the laptop
+
+42
+00:00:53.080 --> 00:00:54.180
+asks OpenCode
+
+43
+00:00:54.200 --> 00:00:54.980
+on the GPU box
+
+44
+00:00:55.000 --> 00:00:55.840
+for a benchmark.
+
+45
+00:00:55.860 --> 00:00:56.940
+pi on the server
+
+46
+00:00:56.960 --> 00:00:58.200
+reports back to Claude.
+
+47
+00:00:58.220 --> 00:00:59.080
+Nothing listens
+
+48
+00:00:59.100 --> 00:01:00.060
+on the network.
+
+49
+00:01:00.200 --> 00:01:01.300
+Install with one line,
+
+50
+00:01:01.320 --> 00:01:02.160
+and setup connects
+
+51
+00:01:02.180 --> 00:01:03.540
+the tools you have.
+
+52
+00:01:03.720 --> 00:01:04.300
+crosspeer.
+
+53
+00:01:04.320 --> 00:01:06.100
+Let your agents talk.
+
